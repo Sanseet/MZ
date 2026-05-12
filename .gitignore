@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+
+# Dataset (too large for git)
+coco_subset/
+
+# Training outputs
+runs/
+
+# Claude Code project config
+.claude/
